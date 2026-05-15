@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang = "en">
+    <head>
+        <meta charset="utf-8">
+        <title>test</title>
+		<link rel= "icon" type= "image/x-icon" href= "/img/favicon.png">
+		<!--<link rel= "stylesheet" type= "text/css" href= "/mystyle.css">-->
+        <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.2/themes/base/jquery-ui.css">
+        
+        <style>
+            #draggable { width: 100px; height: 100px; padding: 0.5em; float: left; margin: 10px 10px 10px 0; }
+            #droppable { width: 150px; height: 150px; padding: 0.5em; float: left; margin: 10px; }
+        </style>
+        
+        <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+        <script src="https://code.jquery.com/ui/1.14.2/jquery-ui.js"></script>
+    </head>
+    
+    <body>
+        <header>
+            <p><a href = "/">Home &#92; </a>UiExp</p>
+            
+			<h1>Header/heading1</h1>
+		</header>
+        <main>
+			<h2>heading2a</h2>
+			<p>paragraph1</p>
+			<h2>heading2b</h2>
+			<p>paragraph2</p>
+			
+			<p>paragraph3</p>
+			
+			
+			
+			<label>Arrival date:</label>
+			<label><input type="text" id="datepicker"></label>
+
+            
+            
+            
+            <div id="draggable" class="ui-widget-content">
+                <p>Drag me to my target</p>
+            </div>
+
+            <div id="droppable" class="ui-widget-header">
+                <p>Drop here</p>
+            </div>
+
+            <div id="dialog" title="Basic dialog">
+                <p>This is the default dialog which is useful for displaying information. The dialog window can be moved, resized and closed with the 'x' icon.</p>
+            </div>
+            
+            
+            
+            
+            <script>
+                $( function() 
+                {
+                    $( "#datepicker" ).datepicker();
+                });
+
+                $( function() 
+                {
+                    $( "#draggable" ).draggable();
+                    $( "#droppable" ).droppable
+                    ({
+                        drop: function( event, ui ) 
+                        {
+                            $( this )
+                            .addClass( "ui-state-highlight" )
+                            .find( "p" )
+                            .html( "Dropped!" );
+                        }
+                    });
+                }); 
+                
+                $( function()
+                {
+                    $( "#dialog" ).dialog();
+                });
+            </script>
+            
+		</main>
+        <footer>
+			<p>Created by Benjamin Humig &#169; 2026 </p>
+		</footer>
+    </body>
+</html>
+
+
+

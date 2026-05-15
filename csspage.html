@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>CSS Exercise</title>
+  <link rel= "icon" type= "image/x-icon" href= "/img/favicon.png">
+	<style>
+/*		This is where you write your CSS.*/
+        
+      body /* * */
+      {
+        /*font-family: sans-serif;*/
+        font-size: medium;
+        white-space: normal;
+        margin: 4px;
+      }
+      
+      /* To visually hide the link */
+      .visually-hidden {
+        clip: rect(0 0 0 0);
+        height: 1px;
+        margin: -1px;
+        overflow: hidden;
+        padding: 0;
+        position: absolute;
+        white-space: nowrap;
+        width: 1px;
+      }
+      /* To make skip links visible on focus */
+      .visually-hidden:focus {
+        clip: auto;
+        height: auto;
+        margin: 0;
+        overflow: visible;
+        position: absolute;
+        width: auto;
+        /* Adjust the remaining properties to match design */
+        outline: none;
+        background-color: black;
+        font-size: 1.5rem;
+        font-weight: bold;
+        /*color: #5B8900;*/
+        color: gold;
+        padding: 10px;
+        top: 10px;
+        left: 10px;
+      }
+
+      
+      h1
+      {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: larger;
+        color: dodgerblue;
+        text-align-last: center;
+        text-shadow: .09em .08em .1em blue;
+      }
+      
+      h2
+      {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size:large;
+        color: darkred;
+      }
+      
+      h2 + p
+      {
+        font-size:medium;
+        color:darkgreen;
+        text-indent: 12px;
+      }    
+      
+      blockquote, cite
+      {
+        font-style: italic;
+        color:chocolate;
+      }     
+      
+      footer
+      {
+        font-size: smaller;
+          color:brown;
+      }
+      
+	</style>
+</head>
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+<!--Students: After you change the year and name in the footer, all your work on this assignment should be within <style></style> tags you set up after the </title>tag. Do NOT change anything between the <body></body> tags. The challenge is to accomplish all the visual changes listed in items 1-10 using CSS only.-->
+
+<body>
+<header>
+  <a class="visually-hidden" href="#main">Skip to main content</a>
+  <p><a href = "/">Home &#92; </a>CSS Exercise</p>
+  <h1 id="main">CSS Exercise Page</h1>
+</header>
+<main>
+  <p>This project begins with this page's ready-made HTML. Your challenge is to  write embedded CSS code to solve the problems set out in questions 1-10 below. </p>
+  <blockquote>
+    <p>&#8220;I hear and I forget. I see and I remember. I do and I understand.&#8221;</p>
+    <footer>
+      <p>&#8212; <cite>Old Chinese Proverb</cite></p>
+    </footer>
+  </blockquote>
+  <section id="tasks">
+    <h2>CSS Tasks</h2>
+    <p>The numbered items below are the tasks you need to complete. These exercises will test your knowledge of common CSS selectors and text-related properties. If you get stuck, refer back to <strong>chapters 11 &amp; 12</strong> in your book. Use best practices when writing the CSS. For instance, if you have multiple elements that have the same properties applied, combine the selectors.<strong>Test all of your changes to verify your CSS is working as expected.</strong></p>
+    <ol>
+      <li>Write a rule that will globally apply an appropriate sans-serif <strong>font stack</strong> default for every element on the page, and globally set the default base font size and spacing between lines for all elements. </li>
+      <li>Override the previous font setting just for the headings—write a rule that will make all heading levels 1 and 2 use an appropriate serif font stack of your choice.</li>
+      <li>Use only color names for the following prompts.</li>
+      <li>Write a rule to apply a <strong>relative</strong> font size (other than default) and new text color only for the heading 1 element.</li>
+      <li>Write a rule to apply a relative font size  (other than default) and another text color for all heading 2 elements. Just be sure that headings are larger than paragraphs, and heading 2 elements are smaller than heading 1.</li>
+      <li>Write a rule to apply an another text color and increase the spacing between lines for all paragraph elements.</li>
+      <li>Write a rule to apply italics and another text color just for the quote.</li>
+      <li>Write a rule to apply a relative font size (smaller than default) and another text color only to the text in the page <strong>footer</strong>.</li>
+      <li>Write a rule to apply an appropriate Web safe font <strong>(display category)</strong> for only the heading 1 element, center align it, and apply decorative properties of your choice (letter-spacing, text-shadow, text-transform but not text-decoration).</li>
+      <li>Write a rule to indent the first line of each paragraph that directly follows a level 2 heading.</li>
+    </ol>
+  </section>
+  <section id="resources">
+    <h2>Project Resources</h2>
+    <p>Use your textbook chapters to complete the above tasks.These resources may also be  helpful as  you learn  to  implement CSS:</p>
+    <ul>
+      <li>For help with color selection, check <a href="http://learningwebdesign.com/colornames.html" title="CSS3 Color Names">CSS3 Color Names</a> and remember to use only color names &mdash;i.e., red not #FF0000.</li>
+      <li><a href="https://www.lifewire.com/web-safe-font-stacks-3467429" title="Web Safe Font Stacks" target="_blank">Web Safe Font Stacks</a> </li>
+      <li>Use <a href="http://www.google.com/webfonts/" title="Google Web Fonts"   target="_blank">Google Web Fonts</a> to find appropriate web fonts</li>
+      <li>Validate your CSS with the <a href="https://jigsaw.w3.org/css-validator/#validate_by_upload"  target="blank">CSS Validator</a></li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <p>Site design copyright &#169; 2026 Benjamin Humig. All rights reserved.</p>
+</footer>
+</body>
+</html>
